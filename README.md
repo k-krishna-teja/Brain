@@ -1,3 +1,5 @@
+Interested to develop this more , like adding 9-1 rule(for more details of 9-1 rule please reach out to this article "https://medium.com/@karnakantikrishnateja4187/9-1-eb39c872f035") or such similar , if anyone has an idea or suggestion , please feel free to reach out to "krishnatejakarnakanti@gmail.com"
+
 # Building a Brain in 10 Minutes
 
 <a href="https://colab.research.google.com/github/NVDLI/notebooks/blob/master/building-a-brain/BuildingABrian.ipynb" target="_blank">![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)</a>
